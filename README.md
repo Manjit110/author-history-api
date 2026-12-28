@@ -38,7 +38,7 @@ You can also open the project in IntelliJ or any compiler and run `AuthorHistory
 Open this in a browser:
 
 ```
-http://localhost:8080/api/author-history?author=epaga
+http://localhost:8080/api/author-history?authorName=epaga
 ```
 
 Press `Ctrl + C` in the terminal to stop the app.
